@@ -1,0 +1,1 @@
+- [Paintings Up project notes](project-notes.md) — static app to fix uneven lighting on painting photos: files, correction modes, worker, export rules
